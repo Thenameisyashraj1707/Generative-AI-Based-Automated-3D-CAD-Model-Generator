@@ -1,0 +1,5 @@
+cadquery
+pandas
+ollama
+ezdxf
+tk

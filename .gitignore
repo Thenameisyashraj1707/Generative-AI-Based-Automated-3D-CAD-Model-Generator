@@ -1,0 +1,42 @@
+# Virtual Environment
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# STEP and CAD outputs
+*.step
+*.stp
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Build files
+dist/
+build/
+*.egg-info/
+
+# Ollama local files (if any)
+ollama/
+
+# Temporary files
+*.tmp
+*.bak
